@@ -1,3 +1,4 @@
+html{scroll-behavior: smooth;}
 :root{
 --bg-page: #f3f7fa;
 --greed-color: #ffffff;
