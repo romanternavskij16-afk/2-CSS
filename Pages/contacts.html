@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="uk">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Контакти і взаємодія — Git у студентських проєктах</title>
+         <link rel="stylesheet" href="../Assets/css/style.css">
+    </head>
+    <body id="top">
+        <header>
+            <h2>Навігація</h2>
+            <nav class="site-nav">
+                <ul>
+                    <li><a href="../index.html">Головна</a></li>
+                    <li><a href="about.html">Моя біографія</a></li>
+                    <li><a href="contacts.html" aria-current="page" >Контакти і взаємодія</a></li>
+                    <li><a href="resources.html">Джерела та розширення</a></li>
+                    <li><a href="materials.html">Таблиця Git команд</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <h1><strong>Контакти і взаємодія: повідомлення про проблему з репозиторієм</strong></h1>
+            <p>На цій сторінці зібрано тематичні способи звернення щодо навчального проєкту «Git у студентських проєктах» (варіант 03, Тернавський Р., група ПІ-252), часті запитання та форма для фіксації проблем із репозиторієм.</p>
+
+           <section id="issue-form">
+  <h2><strong>Форма повідомлення про проблему з репозиторієм</strong></h2>
+  <form action="https://formspree.io/f/xjywdjno" method="post">
+    <fieldset>
+      <legend>Дані звернення та опис проблеми</legend>
+
+      <div class="form-field">
+        <label for="author-name">Ваше ім'я або псевдонім у проєкті:</label>
+        <input type="text" id="author-name" name="author_name" required>
+      </div>
+
+      <div class="form-field">
+        <label for="author-email">Електронна пошта для зворотного зв'язку:</label>
+        <input type="email" id="author-email" name="author_email" required>
+      </div>
+
+      <div class="form-field">
+        <label for="problem-type">Тип проблеми з репозиторієм:</label>
+        <select id="problem-type" name="problem_type" required>
+          <option value="">Оберіть варіант</option>
+          <option value="init-status">Помилка ініціалізації або перевірки стану</option>
+          <option value="add-commit">Проблема з підготовкою або фіксацією коміту</option>
+          <option value="branches">Плутанина з гілками або версіями файлів</option>
+          <option value="console-vs">Розбіжність між консоллю Git та Visual Studio</option>
+        </select>
+      </div>
+
+      <div class="form-field">
+        <label for="problem-details">Детальний опис проблеми (файли, команда або крок відтворення):</label>
+        <textarea id="problem-details" name="problem_details" rows="5" cols="50" required></textarea>
+      </div>
+
+      <button type="submit">Надіслати повідомлення</button>
+    </fieldset>
+  </form>
+</section>
+
+            <section id="contact-channels">
+                <h2><strong>Тематичні способи взаємодії щодо проєкту</strong></h2>
+                <dl>
+                    <dt>Питання щодо структури сторінок і HTML-розмітки</dt>
+                    <dd>Узгодження назв файлів у корені та в папці Pages, перевірка локальних шляхів і валідності HTML5 перед здачею.</dd>
+
+                    <dt>Питання щодо практик роботи з Git</dt>
+                    <dd>Обговорення порядку базових команд, роботи з комітами та гілками під час навчальних завдань.</dd>
+
+                    <dt>Звіти про помилки у файлах проєкту</dt>
+                    <dd>Фіксація невідповідностей у змісті сторінок або битих локальних посилань за допомогою форми вище.</dd>
+                </dl>
+            </section>
+
+            <section id="faq">
+                <h2><strong>FAQ: часті запитання</strong></h2>
+                <dl>
+                    <dt>Чому форма повідомлення про проблему розміщена саме на contacts.html?</dt>
+                    <dd>Щоб зібрати звернення та взаємодію в одному місці і не дублювати однакову форму на сторінках materials.html чи about.html.</dd>
+
+                    <dt>Чи обов'язково заповнювати всі поля форми перед відправкою?</dt>
+                    <dd>Так, ключові поля позначені атрибутом required, тому браузер перевірить їх заповнення ще до відправки форми.</dd>
+
+                    <dt>Що вказати в описі проблеми, якщо вона виникла під час роботи з файлами?</dt>
+                    <dd>Варто зазначити назву файлу, обраний тип проблеми та коротко описати, на якому кроці з'явився збій.</dd>
+                </dl>
+            </section>
+        </main>
+        <footer>
+            <p>«Git у студентських проєктах» (Варіант 03) — Тернавський Р., група ПІ-252.</p>
+            <p><a href="#top">Повернутися нагору</a></p>
+            <details>
+  <summary>Чи обов'язково заповнювати всі поля форми?</summary>
+  <p>Так, усі поля мають атрибут <code>required</code>.</p>
+</details>
+        </footer>
+    </body>
+</html>

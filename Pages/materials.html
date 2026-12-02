@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="uk">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Матеріали — Git у студентських проєктах</title>
+         <link rel="stylesheet" href="../Assets/css/style.css">
+    </head>
+    <body id="top">
+        <header>
+            <h2>Навігація</h2>
+            <nav class="site-nav">
+                <ul>
+                    <li><a href="../index.html">Головна</a></li>
+                    <li><a href="about.html">Моя біографія</a></li>
+                    <li><a href="contacts.html">Контакти і взаємодія</a></li>
+                    <li><a href="resources.html">Джерела та розширення</a></li>
+                    <li><a href="materials.html" aria-current="page">Таблиця Git команд</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <h1><strong>Матеріали: послідовність перших команд Git</strong></h1>
+            <p>Під час старту роботи над студентським проєктом важливо діяти послідовно: спочатку ініціалізувати або підтягнути репозиторій, перевірити стан файлів, підготувати зміни до фіксації, створити коміт, за потреби винести задачу в окрему гілку та переглянути історію.</p>
+
+            <section id="sequence">
+                <h2><strong>Послідовність перших команд і пояснення</strong></h2>
+                <ol>
+                    <li><strong>Ініціалізація репозиторію (`git init`):</strong> створює приховану папку `.git` у поточному каталозі, щоб Git почав відстежувати зміни в проєкті.</li>
+                    <li><strong>Перевірка стану (`git status`):</strong> показує, які файли змінені, нові або вже додані до області підготовки (staging area).</li>
+                    <li><strong>Підготовка змін (`git add .`):</strong> переносить змінені й нові файли в індекс, щоб вони потрапили в наступний коміт.</li>
+                    <li><strong>Фіксація коміту (`git commit -m "..."`):</strong> записує знімок підготовлених змін в історію разом із коротким зрозумілим повідомленням.</li>
+                    <li><strong>Створення гілки (`git switch -c ...`):</strong> створює нову гілку для окремого завдання і одразу перемикає на неї, не чіпаючи основну лінію.</li>
+                    <li><strong>Перегляд історії (`git log --oneline`):</strong> виводить компактний список комітів, щоб швидко звірити хід роботи та хеші змін.</li>
+                </ol>
+            </section>
+<section id="glossary">
+    <h2><strong>Ключові поняття Git</strong></h2>
+    <dl>
+     <dt>Робоча директорія</dt>
+     <dd>Папка з файлами проєкту, які ви редагуєте; Git порівнює її з індексом (<code>git status</code>).</dd>
+        <dt>Індекс (staging area)</dt>
+        <dd>Проміжний список підготовлених змін, які потраплять у наступний коміт після <code>git add</code>.</dd>
+
+        <dt>Коміт</dt>
+        <dd>Зафіксований знімок стану проєкту в історії разом із повідомленням про виконаний крок.</dd>
+
+        <dt>Гілка</dt>
+        <dd>Окрема лінія розробки для паралельної роботи над задачею без ризику зламати основну версію.</dd>
+    </dl>
+</section>
+  <div id="commands-table" class="table-scroll">
+  <table class="data-table">
+    <caption>Базові команди Git для студентського проєкту</caption>
+    <thead>
+      <tr>
+        <th scope="col">Команда Git</th>
+        <th scope="col">Призначення</th>
+        <th scope="col">Приклад</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><code>git status</code></td>
+        <td>Перевірка стану робочого каталогу та індексу</td>
+        <td><code>git status</code></td>
+      </tr>
+      <tr>
+        <td><code>git add</code></td>
+        <td>Підготовка змінених файлів до коміту</td>
+        <td><code>git add .</code></td>
+      </tr>
+      <tr>
+        <td><code>git commit</code></td>
+        <td>Збереження підготовлених змін у локальній історії</td>
+        <td><code>git commit -m "Додано таблицю команд"</code></td>
+      </tr>
+      <tr>
+        <td><code>git branch</code></td>
+        <td>Перегляд, створення або видалення гілок</td>
+        <td><code>git branch feature-menu</code></td>
+      </tr>
+    </tbody>
+  </table>
+</div>  
+        </main>
+        <footer>
+            <p>«Git у студентських проєктах» (Варіант 03) — Тернавський Р., група ПІ-252.</p>
+            <p><a href="#top">Повернутися нагору</a></p>
+        </footer>
+    </body>
+</html>

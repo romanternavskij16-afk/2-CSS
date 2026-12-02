@@ -1,0 +1,305 @@
+:root{
+--bg-page: #f3f7fa;
+--greed-color: #ffffff;
+--soft-color :#fdece8;
+--main-git : #F05032;
+--main-text: #243d52;
+--border-color:#c5d3de;
+--link-color:#086b90;
+--focus-color:#dca956
+}
+@keyframes nav-wobble {
+  0%, 100% {
+    transform: scale(1.00) rotate(0deg);
+  }
+  25% {
+    transform: scale(1.10) rotate(-2deg)
+  }
+ 
+}
+body {
+  font-family: Arial, sans-serif;
+  color: var(--main-text);
+  background-color: #f3f7fa;
+  font-size: 16px;
+  line-height: 1.6;
+}
+h1, h2,h3 { line-height: 1.2; color: var(--main-git); }
+a { color:var(--link-color);text-decoration: none; }
+a:hover {text-decoration: none; color: var(--main-git);}
+a:focus-visible { outline: 3px solid var(--focus-color); }
+mark{
+    background-color: var(--main-git);
+    color: var(--greed-color);
+    font-weight: bold;
+    padding: 3px 8px;
+    border-radius:  6px; 
+}
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+.site-nav ul {
+  font-weight: bold;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .5rem .4rem;   
+  margin: 0; padding: 0; list-style: none;
+}
+.site-nav a{
+  display: inline-block;
+  color: var(--main-text);
+  background-color:var(--soft-color);
+  border:1px solid var(--border-color);
+  padding: 3px 8px;
+  border-radius: 10px;
+}
+.site-nav a:hover{
+  background-color: var(--main-git);
+  color: var(--greed-color);
+  border-color: var(--main-git);
+  animation: nav-wobble 0.60s ease-in-out;
+}
+.site-nav a[aria-current="page"] {
+  background: var(--main-git);
+  color: #ffffff;
+  font-weight: 600;
+}
+.code-snippet-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+.code-snippet {
+  margin: 0;
+  padding: .75rem 1rem;
+  background: var(--soft-color);
+  border: 1px solid var(--border-color);
+  border-radius: .6rem;
+  overflow-x: auto;
+}
+.card-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 1rem;
+  background: var(--greed-color);
+  border: 1px solid var(--border-color);
+  border-radius: .6rem;
+}
+.card figure {
+  margin: auto 0 0;
+}
+.card img {
+  display: block;
+  width: 100%;
+  height: 12rem;
+  object-fit: contain;
+}
+.card figcaption {
+  margin-top: .5rem;
+  font-size: .875rem;
+}
+@media (min-width: 40rem) {
+  .card-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (min-width: 64rem) {
+  .card-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+.table-scroll {
+  overflow-x: auto;
+  max-width: 100%;
+}
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  color: var(--main-text);
+}
+.data-table caption {
+  text-align: left;
+  font-weight: 700;
+  margin-bottom: .6rem;
+  color: var(--main-text);
+}
+.data-table th,
+.data-table td {
+  padding: .75rem 1rem;
+  border: 1px solid var(--border-color);
+  text-align: left;
+  vertical-align: top;
+}
+.data-table thead {
+  background: var(--main-git);
+  color: #ffffff;
+}
+.data-table tbody tr:nth-child(odd) {
+  background: var(--greed-color);
+}
+.data-table tbody tr:nth-child(even) {
+  background: var(--soft-color);
+}
+#issue-form fieldset {
+  background: var(--greed-color);
+  border: 1px solid var(--border-color);
+  border-radius: .5rem;
+  padding: 1.25rem;
+  color: var(--main-text);
+}
+#issue-form legend {
+  padding: 0 .5rem;
+  font-weight: 700;
+  color: var(--main-text);
+}
+.form-field {
+  margin-bottom: 1rem;
+}
+.form-field label {
+  display: block;
+  margin-bottom: .35rem;
+  font-weight: 600;
+  color: var(--main-text);
+}
+#issue-form input,
+#issue-form select,
+#issue-form textarea {
+  width: 100%;
+  max-width: 100%;
+  padding: .7rem;
+  background: var(--greed-color);
+  color: var(--main-text);
+  border: 1px solid var(--border-color);
+  border-radius: .4rem;
+  font: inherit;
+  box-sizing: border-box;
+}
+#issue-form textarea {
+  resize: vertical;
+  min-height: 7rem;
+}
+#issue-form button[type="submit"] {
+  padding: .65rem 1.15rem;
+  background: var(--main-git);
+  color: #ffffff;
+  border: 0;
+  border-radius: .4rem;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+#issue-form button[type="submit"]:hover {
+  filter: brightness(0.94);
+}
+#issue-form input:focus-visible,
+#issue-form select:focus-visible,
+#issue-form textarea:focus-visible,
+#issue-form button:focus-visible {
+  outline: 3px solid var(--focus-color);
+  outline-offset: 2px;
+}.biography {
+  display: flow-root;
+  background: var(--greed-color);
+  color: var(--main-text);
+  border: 1px solid var(--border-color);
+  border-radius: .5rem;
+  padding: 1.25rem;
+}
+
+.biography h1,
+.biography h2 {
+  color: var(--main-text);
+  margin-top: 0;
+}
+
+.biography section + section {
+  margin-top: 1.25rem;
+}
+
+.biography-photo {
+  float: right;
+  width: 12rem;
+  max-width: 42%;
+  margin: 0 0 1rem 1.25rem;
+  padding: .5rem;
+  background: var(--soft-color);
+  border: 1px solid var(--border-color);
+  border-radius: .4rem;
+}
+
+.biography-photo img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border-radius: .25rem;
+}
+
+.biography-photo figcaption {
+  margin-top: .5rem;
+  font-size: .875rem;
+  text-align: center;
+  color: var(--main-text);
+}
+
+@media (max-width: 42rem) {
+  .biography-photo {
+    float: none;
+    width: 12rem;
+    max-width: 100%;
+    margin: 0 auto 1rem;
+  }
+}
+.git-list {
+  list-style: none;
+  padding-left: 0;
+  margin: 1rem 0;
+  display: grid;
+  gap: .75rem;
+}
+
+.git-list li {
+  position: relative;
+  padding: .75rem 1rem .75rem 2.25rem;
+  background: var(--greed-color);
+  color: var(--main-text);
+  border: 1px solid var(--border-color);
+  border-radius: .4rem;
+}
+
+.git-list li::before {
+  content: "";
+  position: absolute;
+  left: .95rem;
+  top: 1.15rem;
+  width: .55rem;
+  height: .55rem;
+  border-radius: 50%;
+  background: var(--main-git);
+}
+
+.git-list li:nth-child(even) {
+  background: var(--soft-color);
+}
+
+.git-list a {
+  color: var(--link-color);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.git-list a:hover,
+.git-list a:focus-visible {
+  text-decoration: underline;
+  outline: 2px solid var(--focus-color);
+  outline-offset: 2px;
+  border-radius: .2rem;
+}
